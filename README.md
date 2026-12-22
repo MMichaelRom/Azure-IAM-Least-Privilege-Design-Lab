@@ -103,7 +103,7 @@ revoke inherited access.
 | Finance resource group visibility | Passed |
 | IT resources hidden from Finance | Passed |
 | Marketing resources hidden from Finance | Passed |
-| Unauthorized tag modification | Denied as expected |
+| Unauthorized tag modification | Denied |
 
 ## Skills Demonstrated
 
